@@ -16,6 +16,8 @@ All three targets compiled. Mesh scale, pivots, materials and camera collision p
 
 **Shipping-native navigation, F10 and normal exit checks are deferred.** The Shipping workshop rendered behind a Windows Firewall prompt. The owner has deferred Windows-dependent checks to a later combined session. Uneven frame pacing and the startup CSV profiler issue remain unresolved. These limitations are listed in the release notes. Milestone review is pending.
 
+The first offline network-permission trigger is still under investigation. Local playtest updates now use one consistent executable location to reduce repeated questions caused by changing paths. The workflow was verified against the release ZIP. The later Windows session will check actual startup behavior.
+
 ## Controls
 
 Choose Enter test scene. W/S moves forward/back, A/D sideways, E/Q up/down and mouse moves the view. Esc opens the placeholder menu and releases the pointer. Back resumes, Return to workshop returns to the garage and Exit closes the game. Settings is a placeholder.
