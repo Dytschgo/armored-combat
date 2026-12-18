@@ -4,28 +4,28 @@ An independent standalone Windows PC game, built with Unreal Engine 5.9 and C++.
 
 ## Download and play
 
-**[Download 0.0.1 preview 3 for Windows — about 332 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.1-preview.3/ArmoredCombat-0.0.1-Win64.zip)**
+**[Download 0.0.1 preview 4 for Windows — about 331 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.1-preview.4/ArmoredCombat-0.0.1-Win64.zip)**
 
-Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Select the named Windows ZIP under Assets. [Release notes, screenshots, checksum and known limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.1-preview.3).
+Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Choose the named Windows ZIP under Assets. [Release notes, screenshots, checksum and limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.1-preview.4).
 
 ## Current preview
 
-The workshop contains an original stationary T-26 blockout, workbench, tool cabinet, crate and service barrel. The test environment includes a ramp and concrete barrier with camera collision. Vehicle driving, aiming, shooting and multiplayer belong to later gameplay milestones. Simple geometry and materials serve the current prototype, with grounded historical realism as the longer-term art direction.
+The stationary original T-26 blockout can now be inspected with a tank-centered 360-degree garage orbit and bounded wheel zoom. Test-range mouse response is faster after correcting multiplied input sensitivity. A simple original apron and workshop boundary close the previously exposed black background. The workbench, cabinet, crate, service barrel, training ramp and concrete barrier remain included.
 
-All three targets compiled. Mesh scale, pivots, materials and camera collision passed automated checks. Packaged Development navigation, restart and exit checks passed, and all 3,105 ZIP entries matched the Shipping extraction.
+All three targets compiled, eight automated camera/UI checks passed, and independent source review found no concrete defects. All 3,097 archive entries matched the Shipping extraction. The exact Shipping executable launched twice on Windows and exited through the menu with code 0 both times. Native input demonstrated full orbit, zoom limits, pitch extremes, menu access, scene travel, range mouse look, workshop pose restoration and F10 exclusion.
 
-**Shipping-native navigation, F10 and normal exit checks are deferred.** The Shipping workshop rendered behind a Windows Firewall prompt. The owner has deferred Windows-dependent checks to a later combined session. Uneven frame pacing and the startup CSV profiler issue remain unresolved. These limitations are listed in the release notes. Milestone review is pending.
+The recorded Firewall requests were traced to a Development diagnostic listener, which is removed locally. Unused online facilities are disabled in this preview. No new security prompt appeared during the two final Shipping launches.
 
-The recorded Firewall requests were traced to a Development diagnostic listener, despite the dialog appearing over the Shipping game. A local fix removed that listener; two Development regression runs exited normally with no observed network endpoints or new matching Firewall events. Existing dialogs still require manual dismissal. This fix is not included in the preview 3 download.
+**Input observations and performance issues remain open.** Some injected drags produced no visible turn; the cause is unresolved. Exact cursor restoration, sustained keyboard movement on this build, physical sensitivity, beyond-window capture and focus loss during a held drag remain unverified. Uneven frame pacing and the startup CSV profiler issue remain unresolved. Administrator-dependent graphics diagnosis is deferred. Testing is on one PC, owner playtesting and milestone approval remain pending, and this is still version 0.0.1.
 
-A newer local foundation candidate adds faster mouse response, tank-centered 360-degree left-drag rotation, wheel zoom and a completed background beyond the open workshop bay. All three targets compiled, eight automated camera/UI checks passed, independent source review found no concrete defects, and all 3,097 archive entries matched the extraction. Direct mouse feel, native capture/focus recovery and the final Shipping launch/navigation/exit remain unverified. The candidate is being held locally until those checks are completed; the public download above remains preview 3. The frame-pacing issue remains unresolved.
+Simple prototype art remains temporary. Grounded historical realism is the longer-term direction. Vehicle driving, aiming, shooting and multiplayer belong to later gameplay milestones.
 
 ## Controls
 
-Choose Enter test scene. W/S moves forward/back, A/D sideways, E/Q up/down and mouse moves the view. Esc opens the placeholder menu and releases the pointer. Back resumes, Return to workshop returns to the garage and Exit closes the game. Settings is a placeholder.
+Garage: left-drag over the scene to orbit, scroll to zoom, Esc for the placeholder menu. Enter test scene opens the inspection range: W/S forward/back, A/D sideways, E/Q up/down and mouse to look. Esc releases the pointer; Back resumes. Return to workshop restores the opening view. Exit closes the game. Settings is a placeholder.
 
 ## Project updates
 
-Tested Windows downloads, release notes and current status are maintained here after verified changes. The native Unreal source and detailed development evidence are maintained locally. The release notes identify the game source checkpoint. GitHub's automatic Source code archives contain the repository snapshot.
+Tested Windows downloads, release notes and accurate status are maintained here after verified changes. The native Unreal source and detailed development evidence are maintained locally. Release notes identify the game source checkpoint. GitHub's automatic Source code archives contain the public repository snapshot, not the playable Windows build.
 
-The previous top-down, three-wave browser arena has been retired. Its original source remains in Git history, and the browser entry displays a retirement notice. Earlier Windows previews are available in release history.
+The previous top-down, three-wave browser arena has been retired. Its original source remains in Git history, and the browser entry displays a retirement notice. Earlier Windows previews remain available in release history.
