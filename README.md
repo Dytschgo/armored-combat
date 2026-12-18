@@ -14,7 +14,7 @@ The workshop contains an original stationary T-26 blockout, workbench, tool cabi
 
 All three targets compiled. Mesh scale, pivots, materials and camera collision passed automated checks. Packaged Development navigation, restart and exit checks passed, and all 3,105 ZIP entries matched the Shipping extraction.
 
-**Shipping-native navigation, F10 and normal exit checks are deferred.** The Shipping workshop rendered behind a Windows Firewall prompt. The owner has scheduled Windows-dependent checks for a later combined session. Uneven frame pacing and the startup CSV profiler issue remain unresolved. These limitations are listed in the release notes. Milestone review is pending.
+**Shipping-native navigation, F10 and normal exit checks are deferred.** The Shipping workshop rendered behind a Windows Firewall prompt. The owner has deferred Windows-dependent checks to a later combined session. Uneven frame pacing and the startup CSV profiler issue remain unresolved. These limitations are listed in the release notes. Milestone review is pending.
 
 ## Controls
 
