@@ -24,6 +24,8 @@ In the test scene use **W/S** forward/back, **A/D** sideways, **E/Q** up/down an
 
 ## Project updates
 
+The owner has deferred administrator-dependent performance diagnostics for a later combined Windows session. The frame-pacing issue remains unresolved. Two Astra 6.3 resource tasks are preparing an original rough T-26 Blender blockout and a small modular workshop/training kit in parallel. These resources are under preparation and are not yet included in the playable download.
+
 Tested Windows downloads, release notes, launch instructions and current status are maintained here after verified changes. The native Unreal source and detailed development evidence remain local; this repository's source snapshot is not the packaged game's source checkpoint. The release notes identify the build checkpoint.
 
 The previous top-down, three-wave browser arena has been retired. It is not the approved game or a preview of its gameplay. Its original source remains in Git history; the browser entry displays a retirement notice.
