@@ -16,7 +16,9 @@ All three targets compiled. Mesh scale, pivots, materials and camera collision p
 
 **Shipping-native navigation, F10 and normal exit checks are deferred.** The Shipping workshop rendered behind a Windows Firewall prompt. The owner has deferred Windows-dependent checks to a later combined session. Uneven frame pacing and the startup CSV profiler issue remain unresolved. These limitations are listed in the release notes. Milestone review is pending.
 
-The first offline network-permission trigger is still under investigation. Local playtest updates now use one consistent executable location to reduce repeated questions caused by changing paths. The workflow was verified against the release ZIP. The later Windows session will check actual startup behavior.
+The recorded Firewall requests were traced to a Development diagnostic listener, despite the dialog appearing over the Shipping game. A local fix removed that listener; two Development regression runs exited normally with no observed network endpoints or new matching Firewall events. Existing dialogs still require manual dismissal. This fix is not included in the preview 3 download.
+
+A newer local foundation candidate adds faster mouse response, tank-centered 360-degree left-drag rotation, wheel zoom and a completed background beyond the open workshop bay. All three targets compiled, eight automated camera/UI checks passed, independent source review found no concrete defects, and all 3,097 archive entries matched the extraction. Direct mouse feel, native capture/focus recovery and the final Shipping launch/navigation/exit remain unverified. The candidate is being held locally until those checks are completed; the public download above remains preview 3. The frame-pacing issue remains unresolved.
 
 ## Controls
 
