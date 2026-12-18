@@ -1,17 +1,27 @@
 # Armored Combat
 
-An independent standalone **Windows PC game**, built with Unreal Engine C++. The name is provisional.
+An independent standalone **Windows PC game**, built with Unreal Engine 5.9 and C++. The name is provisional.
+
+## Download and play
+
+**[Download the 0.0.1 Windows Foundation Preview — about 332 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.1-preview.1/ArmoredCombat-0.0.1-Win64.zip)**
+
+1. Right-click the ZIP and choose **Extract All** into a new folder.
+2. Keep all extracted files together and open **Play.cmd**.
+3. Unreal Editor and T3 Code are not required.
+
+[Release notes, controls, checksum and known limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.1-preview.1). Download the named Windows ZIP; GitHub's automatic Source code archives are not the playable game.
 
 ## Current status
 
-**0.0.1 Foundation is under development. No verified Windows review build is available yet.** This milestone covers a placeholder 3D garage, a test level, diagnostics, Windows packaging and recovery. Driving and combat belong to later approved milestones.
+**0.0.1 is a foundation preview, with an unresolved frame-pacing issue.** It contains a real-time workshop with an original placeholder vehicle, a separate graybox test environment, a movable inspection camera, collision, navigation, a Settings placeholder and exit/relaunch. Only the camera moves; tank driving, aiming, shooting and multiplayer are not implemented.
 
-The previous top-down, three-wave browser arena has been retired. It is not the approved game or a preview of its gameplay. Its original source remains in Git history; the browser entry now displays a retirement notice.
+Functional checks passed on one Windows development PC. A second PC has not yet been tested. Performance investigation and owner review remain open; development has not advanced to 0.0.2.
 
-## Development
+In the test scene use **W/S** forward/back, **A/D** sideways, **E/Q** up/down and the mouse to look. **Esc** opens the placeholder menu. **Back** resumes, **Return to workshop** returns to the garage and **Exit** closes the game.
 
-The Unreal source, design documents and milestone evidence are being developed and tested locally. This repository update retires the old browser prototype; it does not publish the unfinished Unreal source or a playable Windows build.
+## Project updates
 
-## Playable downloads
+Tested Windows downloads, release notes, launch instructions and current status are maintained here after verified changes. The native Unreal source and detailed development evidence remain local; this repository's source snapshot is not the packaged game's source checkpoint. The release notes identify the build checkpoint.
 
-The intended delivery is a tested Windows ZIP that can run without Unreal Editor. A download link will be added after the build is verified and external distribution is approved. The old HTML download is not a Windows game build.
+The previous top-down, three-wave browser arena has been retired. It is not the approved game or a preview of its gameplay. Its original source remains in Git history; the browser entry displays a retirement notice.
