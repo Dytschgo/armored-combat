@@ -4,19 +4,19 @@ An independent standalone **Windows PC game**, built with Unreal Engine 5.9 and 
 
 ## Download and play
 
-**[Download the 0.0.1 Windows Foundation Preview — about 332 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.1-preview.1/ArmoredCombat-0.0.1-Win64.zip)**
+**[Download the 0.0.1 Windows Foundation Preview 2 — about 332 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.1-preview.2/ArmoredCombat-0.0.1-Win64.zip)**
 
 1. Right-click the ZIP and choose **Extract All** into a new folder.
 2. Keep all extracted files together and open **Play.cmd**.
 3. Unreal Editor and T3 Code are not required.
 
-[Release notes, controls, checksum and known limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.1-preview.1). Download the named Windows ZIP; GitHub's automatic Source code archives are not the playable game.
+[Release notes, controls, checksum and known limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.1-preview.2). Download the named Windows ZIP; GitHub's automatic Source code archives are not the playable game.
 
 ## Current status
 
 **0.0.1 is a foundation preview, with an unresolved frame-pacing issue.** It contains a real-time workshop with an original placeholder vehicle, a separate graybox test environment, a movable inspection camera, collision, navigation, a Settings placeholder and exit/relaunch. Only the camera moves; tank driving, aiming, shooting and multiplayer are not implemented.
 
-A correction to the placeholder hull's front slope has passed Development geometry and menu checks locally. The refreshed Shipping package still needs final interaction and exit verification after the owner dismisses a Windows Firewall prompt. The downloadable preview.1 remains the original package until that check passes.
+Preview 2 corrects the placeholder hull's front slope and joins the upper and lower nose cleanly. Geometry probes, packaged visual checks and native Shipping navigation passed. After the owner dismissed the Windows Firewall prompt, Exit returned code 0. This is a hull correction; the frame-pacing issue remains unresolved. Preview 1 remains available in the release history.
 
 Functional checks passed on one Windows development PC. A second PC has not yet been tested. Performance investigation and owner review remain open; development has not advanced to 0.0.2.
 
