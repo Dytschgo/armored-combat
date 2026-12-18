@@ -16,6 +16,8 @@ An independent standalone **Windows PC game**, built with Unreal Engine 5.9 and 
 
 **0.0.1 is a foundation preview, with an unresolved frame-pacing issue.** It contains a real-time workshop with an original placeholder vehicle, a separate graybox test environment, a movable inspection camera, collision, navigation, a Settings placeholder and exit/relaunch. Only the camera moves; tank driving, aiming, shooting and multiplayer are not implemented.
 
+A correction to the placeholder hull's front slope has passed Development geometry and menu checks locally. The refreshed Shipping package still needs final interaction and exit verification after the owner dismisses a Windows Firewall prompt. The downloadable preview.1 remains the original package until that check passes.
+
 Functional checks passed on one Windows development PC. A second PC has not yet been tested. Performance investigation and owner review remain open; development has not advanced to 0.0.2.
 
 In the test scene use **W/S** forward/back, **A/D** sideways, **E/Q** up/down and the mouse to look. **Esc** opens the placeholder menu. **Back** resumes, **Return to workshop** returns to the garage and **Exit** closes the game.
