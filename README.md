@@ -1,31 +1,27 @@
 # Armored Combat
 
-An independent standalone **Windows PC game**, built with Unreal Engine 5.9 and C++. The name is provisional.
+An independent standalone Windows PC game, built with Unreal Engine 5.9 and C++. The name is provisional.
 
 ## Download and play
 
-**[Download the 0.0.1 Windows Foundation Preview 2 — about 332 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.1-preview.2/ArmoredCombat-0.0.1-Win64.zip)**
+**[Download 0.0.1 preview 3 for Windows — about 332 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.1-preview.3/ArmoredCombat-0.0.1-Win64.zip)**
 
-1. Right-click the ZIP and choose **Extract All** into a new folder.
-2. Keep all extracted files together and open **Play.cmd**.
-3. Unreal Editor and T3 Code are not required.
+Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Select the named Windows ZIP under Assets. [Release notes, screenshots, checksum and known limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.1-preview.3).
 
-[Release notes, controls, checksum and known limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.1-preview.2). Download the named Windows ZIP; GitHub's automatic Source code archives are not the playable game.
+## Current preview
 
-## Current status
+The workshop contains an original stationary T-26 blockout, workbench, tool cabinet, crate and service barrel. The test environment includes a ramp and concrete barrier with camera collision. Vehicle driving, aiming, shooting and multiplayer belong to later gameplay milestones. Simple geometry and materials serve the current prototype, with grounded historical realism as the longer-term art direction.
 
-**0.0.1 is a foundation preview, with an unresolved frame-pacing issue.** It contains a real-time workshop with an original placeholder vehicle, a separate graybox test environment, a movable inspection camera, collision, navigation, a Settings placeholder and exit/relaunch. Only the camera moves; tank driving, aiming, shooting and multiplayer are not implemented.
+All three targets compiled. Mesh scale, pivots, materials and camera collision passed automated checks. Packaged Development navigation, restart and exit checks passed, and all 3,105 ZIP entries matched the Shipping extraction.
 
-Preview 2 corrects the placeholder hull's front slope and joins the upper and lower nose cleanly. Geometry probes, packaged visual checks and native Shipping navigation passed. After the owner dismissed the Windows Firewall prompt, Exit returned code 0. This is a hull correction; the frame-pacing issue remains unresolved. Preview 1 remains available in the release history.
+**Shipping-native navigation, F10 and normal exit checks are deferred.** The Shipping workshop rendered behind a Windows Firewall prompt. The owner has scheduled Windows-dependent checks for a later combined session. Uneven frame pacing and the startup CSV profiler issue remain unresolved. These limitations are listed in the release notes. Milestone review is pending.
 
-Functional checks passed on one Windows development PC. A second PC has not yet been tested. Performance investigation and owner review remain open; development has not advanced to 0.0.2.
+## Controls
 
-In the test scene use **W/S** forward/back, **A/D** sideways, **E/Q** up/down and the mouse to look. **Esc** opens the placeholder menu. **Back** resumes, **Return to workshop** returns to the garage and **Exit** closes the game.
+Choose Enter test scene. W/S moves forward/back, A/D sideways, E/Q up/down and mouse moves the view. Esc opens the placeholder menu and releases the pointer. Back resumes, Return to workshop returns to the garage and Exit closes the game. Settings is a placeholder.
 
 ## Project updates
 
-The owner has deferred administrator-dependent performance diagnostics for a later combined Windows session. The frame-pacing issue remains unresolved. The original T-26 blockout and six workshop and training props have passed Blender source and FBX export checks. Their Unreal import and runtime checks are pending.
+Tested Windows downloads, release notes and current status are maintained here after verified changes. The native Unreal source and detailed development evidence are maintained locally. The release notes identify the game source checkpoint. GitHub's automatic Source code archives contain the repository snapshot.
 
-Tested Windows downloads, release notes, launch instructions and current status are maintained here after verified changes. The native Unreal source and detailed development evidence remain local; this repository's source snapshot is not the packaged game's source checkpoint. The release notes identify the build checkpoint.
-
-The previous top-down, three-wave browser arena has been retired. It is not the approved game or a preview of its gameplay. Its original source remains in Git history; the browser entry displays a retirement notice.
+The previous top-down, three-wave browser arena has been retired. Its original source remains in Git history, and the browser entry displays a retirement notice. Earlier Windows previews are available in release history.
