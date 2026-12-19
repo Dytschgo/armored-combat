@@ -28,7 +28,7 @@ The original A/D-from-rest failure is corrected in preview 2. Independent review
 
 Packaged Development course/input checks and a 1,500-frame boot CSV recording exited normally. Native Shipping checks covered launch, course entry, mouse view, reset, menus and exit with code 0. All 3,097 ZIP files matched the pristine Shipping stage. The five release assets' server digests matched local files, and anonymous download access and the public checksum were verified.
 
-**Physical held-key driving remains unverified.** Sustained movement passed through Unreal's injected bindings. Packaged A-only and D-only held-command checks demonstrated opposite turns, braking and reset. Native desktop checks cover navigation, camera, pause/resume and exit, not sustained physical driving. Please playtest A/D alone from rest, W/S with steering, Space and R on your keyboard, plus camera comfort and handling.
+**Initial owner handling feedback is positive.** After the movement correction, the owner reported that the handling feels good. Automated sustained-input checks use Unreal's injected bindings; exhaustive hardware-key and focus-transition coverage remains open. Milestone acceptance and approval for the proposed 0.0.3 aiming/firing/sound scope are still pending.
 
 **Frame pacing remains unresolved.** Its owner-approved deferral extends through 0.0.2, with review before 0.0.3 and earlier reassessment if driving is disrupted. Further deferral requires a recorded reason and checkpoint. No performance-fix or final FPS-target claim is made. Testing is on one Windows PC; extended physical-input edge cases remain unverified.
 
