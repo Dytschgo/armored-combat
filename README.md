@@ -10,6 +10,8 @@ Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extra
 
 ## Current preview
 
+**A T-26 Model 1938 correction is now approved and in progress within 0.0.2.** The owner changed the target from the earlier 1939 interpretation. Historical research and original model changes will be verified before a new download replaces preview 3. The download below is the existing animated prototype; it has not yet received this variant correction.
+
 **Preview 3 adds moving tracks and wheels within 0.0.2.** Road wheels, return rollers, sprockets, idlers and raised tread segments follow actual signed left/right travel. The braked inside track stays still during a tight turn. Pause freezes animation and reset restores the initial pose. Detailed suspension articulation and tracks conforming to bumps remain deferred.
 
 **The T-26 movement correction is retained.** A/D alone now initiates a tight powered turn around the braked inside track. Moving turns lose speed, reverse steering follows travel direction, and the provisional configuration has five forward gears with a 3 km/h reverse limit.
