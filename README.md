@@ -4,19 +4,21 @@ An independent standalone Windows PC game, built with Unreal Engine 5.9 and C++.
 
 ## Download and play
 
-**[Download 0.0.2 Preview 9 for Windows — about 335 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.2-preview.9/ArmoredCombat-0.0.2-Win64.zip)**
+**[Download 0.0.2 Preview 10 for Windows — about 336 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.2-preview.10/ArmoredCombat-0.0.2-Win64.zip)**
 
-Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Choose **Test drive** in the workshop. [Release notes, source-rig study, checksum and limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2-preview.9).
+Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Choose **Test drive** in the workshop. [Release notes, source-rig study, checksum and limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2-preview.10).
 
 ## Current preview
 
-Preview 9 adds articulated T-26 Model 1938 bogies, paired wheel rockers and quarter-elliptic spring packs. The spring roots move with the castings; overlapping free sections approximate bending. Wheels and lower tracks follow terrain, with bounded aggregate hull heave, pitch and roll. Spring tuning is estimated, not historically measured. This is a prototype with no physical track chain, individual wheel-load or leaf-stress simulation.
+Preview 10 reconstructs the original T-26 Model 1938 radio configuration against historical photographs and published multi-view drawings. The upright fighting compartment, turret/bustle, belly, deck and roof fittings are revised. The handrail antenna/supports and paired gun lamps are included. Earlier original assets and previews remain preserved.
 
-The owner deferred the remaining model-shape discrepancy. A08 body forms remain the working baseline without visual acceptance or historical dimensional certification. External antenna ring/supports and twin gun lamps remain absent. Hatches, periscopes and covered hull headlight remain. Assets are original; earlier previews are preserved.
+The new suspension stretch is behind the starting point: turn around and follow **SUSPENSION**. It includes a 75 mm crest, paired 55 mm crests and repeated 35 mm crests, with a dashed diagonal approach to stagger track contact. The exit has recovery space before the amber boundary. R restores the original straight-course start.
 
-Drive in third person on a small original course with road, field, mud, a rise, obstacles, boundaries, telemetry and reset. Accepted acceleration, braking, reverse, automatic gears and horizontal steering are unchanged. A/D alone powers the outer track around the braked inside track; moving turns lose speed and reverse steering follows travel direction. Independent wheel/track phase follows signed distance. Garage orbit and zoom remain available.
+Garage and driving views now reach true overhead and low upward angles while remaining above ground. The camera arm shortens around obstructions and preserves yaw through the overhead position. Camera sphere/near-plane clearance and obstruction recovery have CPU-side verification.
 
-Shipping retains an explicit opt-in headless shutdown route for unattended, non-rendering NullRHI/null-application operation. It checks Workshop assets and requests normal shutdown. Normal play is unchanged when absent; Development gameplay automation remains excluded from Shipping.
+Accepted driving tuning, automatic gears and signed left/right track travel remain unchanged. Articulated paired rockers, spring packs and aggregate hull response remain in place. Rates/travel are estimated, springs use a two-section approximation, and there is no individual wheel-load or physical track-link simulation.
+
+Shipping retains its explicit opt-in headless startup/normal-exit route. Normal play is unchanged when the option is absent; Development gameplay automation remains excluded from Shipping.
 
 ## Controls
 
@@ -26,17 +28,21 @@ Garage: left-drag to orbit, scroll to zoom. Settings remains a placeholder. Cros
 
 ## Verification and limits
 
-Independent source review required and verified corrections to spring mounting, track tangent/clearance, cache invalidation and fail-closed test assertions. Guarded builds, import, cook and staging passed. Parent matched all **3,353 ZIP files** against pristine Shipping and screened archive paths. Public asset digests, anonymous ZIP access and checksum were verified.
+Independent source/model reviews required and verified corrections before import, including the floating circular hatch and collision envelopes. Guarded builds, import, cook and staging passed. Parent matched all **3,405 ZIP files** against pristine Shipping and screened archive paths. All seven public asset digests, anonymous ZIP access and checksum were verified.
 
-Four live Development headless runs at configured caps 30/60/120/144 each passed 17 ordered steps and 362 loaded suspension poses. Actual transforms checked pins, spring root/junction/eye, wheel rims, wheel/backing separation, track clearance and the cache regression. Four-rate model regressions and 22 monitor assertions passed. Every simulated course finish remained 20.566667 seconds. Barrier observations stayed within unchanged accepted bounds. These are not display-FPS measurements or continuous collision proof.
+Four final Development headless runs at configured caps 30/60/120/144 each passed 17 steps, 4,320 garage views, 1,080 driving views/recovery, 362 original hill poses, 1,602 suspension-lane poses and 1,377 lane collision traces. Four-rate model regressions, 16 real-integrator lane traversals and 29 monitor assertions passed. Every straight-course finish remained 20.566667 simulated seconds. These are not display-FPS measurements or continuous collision proof.
+
+A loaded test exposed a real collision miss on an inclined lane mesh. Matching oriented collision boxes at unit scale corrected it without relaxing height tolerance. An initially rejected report also led to separate strict parser validation of lane and collision summaries. Failed evidence is preserved locally.
 
 All ten Shipping expected outcomes passed: normal headless startup/exit, four invalid durations, missing hull, missing spring mesh, stale evidence and timeout cleanup. Positive cases require fresh process-bound readiness and normal exit; exit code alone is insufficient.
 
-**No desktop control or hardware input was used.** This build's rendering, interactive Shipping UI, native controls/focus, graphics performance and subjective suspension feel remain unverified. The attached Blender source-rig study is not a packaged-game screenshot. Previous native checks apply only to their earlier builds. Camera collision uses conservative prototype geometry; tread patterns can alias at speed.
+**No desktop control or hardware input was used.** Rendering, interactive Shipping UI, native controls/focus, graphics performance and subjective camera feel remain unverified for this build. Attached Model-*.png files are original background Blender source-model renders, not packaged-game screenshots. Earlier native checks apply only to their exact earlier builds.
+
+The model is an original reference-based reconstruction with simplified details. The published plates differ in scale by about 2.8%; the fender envelope is about 104 mm longer than a published length of uncertain applicability. Roof/gun-axis picks differ by about 24/30 mm. No exact pixel match or historical dimensional certification is claimed. Sampled geometry and conservative camera collision do not establish continuous collision freedom; tread patterns can alias at speed.
 
 **Frame pacing remains unresolved.** FND-001 is deferred through 0.0.2, with review before 0.0.3 and earlier reassessment if driving is disrupted. Further deferral requires a recorded reason and checkpoint. No performance-fix or final FPS-target claim is made. Testing is on one Windows PC.
 
-Earlier handling feedback was positive. Preview 9 playtesting, formal milestone acceptance and 0.0.3 approval remain pending. No aiming, firing, combat, audio, multiplayer or progression is included.
+The owner liked the suspension in Preview 9. Preview 10 playtesting, model acceptance, formal milestone acceptance and 0.0.3 approval remain pending. No aiming, firing, combat, audio, multiplayer or progression is included.
 
 ## Project updates
 
