@@ -4,34 +4,30 @@ An independent standalone Windows PC game, built with Unreal Engine 5.9 and C++.
 
 ## Download and play
 
-**[Download 0.0.1 preview 4 for Windows — about 331 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.1-preview.4/ArmoredCombat-0.0.1-Win64.zip)**
+**[Download 0.0.1 preview 5 for Windows — about 331 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.1-preview.5/ArmoredCombat-0.0.1-Win64.zip)**
 
-Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Choose the named Windows ZIP under Assets. [Release notes, screenshots, checksum and limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.1-preview.4).
+Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Choose the named Windows ZIP under Assets. [Release notes, screenshots, checksum and limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.1-preview.5).
 
 ## Current preview
 
-The stationary original T-26 blockout can now be inspected with a tank-centered 360-degree garage orbit and bounded wheel zoom. Test-range mouse response is faster after correcting multiplied input sensitivity. A simple original apron and workshop boundary close the previously exposed black background. The workbench, cabinet, crate, service barrel, training ramp and concrete barrier remain included.
+The stationary original T-26 blockout can be inspected from straight overhead or from a low upward angle beside the vehicle. Yaw remains stable through the overhead position. Floor, hull, roof and nearby-object clearance constrain the camera; zooming recomputes the low-angle limit. Full horizontal orbit, wheel zoom and the corrected inspection mouse sensitivity remain included.
 
-All three targets compiled, eight automated camera/UI checks passed, and independent source review found no concrete defects. All 3,097 archive entries matched the Shipping extraction. The exact Shipping executable launched twice on Windows and exited through the menu with code 0 both times. Native input demonstrated full orbit, zoom limits, pitch extremes, menu access, scene travel, range mouse look, workshop pose restoration and F10 exclusion.
+The original workbench, cabinet, crate, service barrel, training ramp and concrete barrier remain included. Simple prototype art is temporary; grounded historical realism is the longer-term direction. Vehicle driving, aiming, shooting and multiplayer belong to later milestones.
 
-The recorded Firewall requests were traced to a Development diagnostic listener, which is removed locally. Unused online facilities are disabled in this preview. No new security prompt appeared during the two final Shipping launches.
+The guarded Editor, Development, Shipping, cook and staging pipeline passed. Eight automated camera/UI steps, ten rendered-view projections and full-orbit collision suites passed. Source review found no blocking defect. All 3,097 ZIP entries independently matched the extraction. Both exact-hash Shipping launches exited through the menu with code 0. Native input demonstrated overhead and low views, rotation at the pole, departure on the same side, zoom, Settings, scene travel, mouse look, pose restoration and F10 exclusion. No security prompt appeared.
 
-**Input observations and performance issues remain open.** Some injected drags produced no visible turn; the cause is unresolved. Exact cursor restoration, sustained keyboard movement on this build, physical sensitivity, beyond-window capture and focus loss during a held drag remain unverified. Uneven frame pacing and the startup CSV profiler issue remain unresolved. Administrator-dependent graphics diagnosis is deferred. Testing is on one PC, owner playtesting and milestone approval remain pending, and this is still version 0.0.1.
+**Input observations and performance issues remain open.** Three injected drags produced no visible turn; the cause is unresolved. Physical feel, sustained held input, beyond-window capture and exact cursor restoration remain unverified. Close zoom can crop the vehicle, and the ceiling limits overhead camera height. Uneven frame pacing and startup CSV profiling remain unresolved. Administrator-dependent diagnosis is deferred. Testing is on one PC; owner playtesting and milestone approval remain pending. This is still milestone 0.0.1.
 
-Simple prototype art remains temporary. Grounded historical realism is the longer-term direction. Vehicle driving, aiming, shooting and multiplayer belong to later gameplay milestones.
-
-## In development
-
-The extended garage camera adds straight-overhead and safe low upward views. It is still being verified locally; the download above remains preview 4. The large editor compilation is complete and its failed file-locked links have been recovered. Build/cook integration and final in-game tests must finish before the next preview is published.
-
-A project build guard now covers the whole pipeline with a cooperative engine lease, competing-use checks and shared-cache fingerprints. Independent source review and fixture checks passed; real-engine integration is in progress. External tools that ignore the lease can still interfere.
+Build tooling now guards the whole pipeline against cooperating overlap and detects unexpected shared-PCH changes. Independent source review, 37 fixture checks and real-engine integration passed. External commands that ignore the lease can still interfere.
 
 ## Controls
 
-Garage: left-drag over the scene to orbit, scroll to zoom, Esc for the placeholder menu. Enter test scene opens the inspection range: W/S forward/back, A/D sideways, E/Q up/down and mouse to look. Esc releases the pointer; Back resumes. Return to workshop restores the opening view. Exit closes the game. Settings is a placeholder.
+Garage: left-drag over the scene to orbit, scroll to zoom. Drag down to rise overhead and up to descend beside the vehicle; horizontal dragging turns the overhead view. Esc opens the placeholder menu.
+
+Enter test scene opens the inspection range: W/S forward/back, A/D sideways, E/Q up/down and mouse to look. Esc releases the pointer; Back resumes. Return to workshop restores the opening view. Exit closes the game. Settings is a placeholder.
 
 ## Project updates
 
-Tested Windows downloads, release notes and accurate status are maintained here after verified changes. The native Unreal source and detailed development evidence are maintained locally. Release notes identify the game source checkpoint. GitHub's automatic Source code archives contain the public repository snapshot, not the playable Windows build.
+Tested Windows downloads, release notes and accurate status are maintained here after verified changes. Native Unreal source and detailed evidence remain local. Release notes identify the game source checkpoint. GitHub's automatic Source code archives contain the public repository snapshot, not the playable Windows build.
 
 The previous top-down, three-wave browser arena has been retired. Its original source remains in Git history, and the browser entry displays a retirement notice. Earlier Windows previews remain available in release history.
