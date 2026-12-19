@@ -20,6 +20,12 @@ The recorded Firewall requests were traced to a Development diagnostic listener,
 
 Simple prototype art remains temporary. Grounded historical realism is the longer-term direction. Vehicle driving, aiming, shooting and multiplayer belong to later gameplay milestones.
 
+## In development
+
+The extended garage camera adds straight-overhead and safe low upward views. It is still being verified locally; the download above remains preview 4. The large editor compilation is complete and its failed file-locked links have been recovered. Build/cook integration and final in-game tests must finish before the next preview is published.
+
+A project build guard now covers the whole pipeline with a cooperative engine lease, competing-use checks and shared-cache fingerprints. Independent source review and fixture checks passed; real-engine integration is in progress. External tools that ignore the lease can still interfere.
+
 ## Controls
 
 Garage: left-drag over the scene to orbit, scroll to zoom, Esc for the placeholder menu. Enter test scene opens the inspection range: W/S forward/back, A/D sideways, E/Q up/down and mouse to look. Esc releases the pointer; Back resumes. Return to workshop restores the opening view. Exit closes the game. Settings is a placeholder.
