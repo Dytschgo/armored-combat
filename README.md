@@ -4,15 +4,15 @@ An independent standalone Windows PC game, built with Unreal Engine 5.9 and C++.
 
 ## Download and play
 
-**[Download 0.0.2 First Drive Preview for Windows — about 331 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.2-preview.2/ArmoredCombat-0.0.2-Win64.zip)**
+**[Download 0.0.2 First Drive Preview for Windows — about 331 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.2-preview.3/ArmoredCombat-0.0.2-Win64.zip)**
 
-Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Choose **Test drive** in the workshop. [Release notes, screenshots, checksum and limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2-preview.2).
+Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Choose **Test drive** in the workshop. [Release notes, screenshots, checksum and limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2-preview.3).
 
 ## Current preview
 
-**Basic running-gear animation is implemented locally within 0.0.2; the new download is held for final native verification.** Moving tracks, road wheels, return rollers, sprockets and idlers follow actual left/right travel, including a stopped inside track during a tight turn. Guarded builds, geometry checks and eleven packaged Development scenarios passed; all 3,129 candidate ZIP files matched Shipping. A Windows Security dialog naming Microsoft .NET Host blocked final native interaction; it has not been attributed to the game. The current preview 2 download still uses static running-gear visuals. Detailed suspension articulation and 0.0.3 remain outside this approval.
+**Preview 3 adds moving tracks and wheels within 0.0.2.** Road wheels, return rollers, sprockets, idlers and raised tread segments follow actual signed left/right travel. The braked inside track stays still during a tight turn. Pause freezes animation and reset restores the initial pose. Detailed suspension articulation and tracks conforming to bumps remain deferred.
 
-**Preview 2 includes the T-26 movement correction.** A/D alone now initiates a tight powered turn around the braked inside track. Moving turns lose speed, reverse steering follows travel direction, and the provisional configuration has five forward gears with a 3 km/h reverse limit.
+**The T-26 movement correction is retained.** A/D alone now initiates a tight powered turn around the braked inside track. Moving turns lose speed, reverse steering follows travel direction, and the provisional configuration has five forward gears with a 3 km/h reverse limit.
 
 Drive the original refined T-26 in third person: accelerate, turn from rest, steer while moving, brake, reverse and use automatic gears. The small original course has road, field and mud responses, a rise, barriers, boundaries and reset. The compact display shows speed, gear, surface and simulated time to the 110 m finish. The garage retains its tank-focused orbit and zoom.
 
@@ -26,15 +26,17 @@ Garage: left-drag to orbit, scroll to zoom. Settings remains a placeholder. Cros
 
 ## Verification and limits
 
-The original A/D-from-rest failure is corrected in preview 2. Independent review found no blocking movement defect in the correction. Guarded Editor, Development, Shipping, cook and staging passed; the existing original vehicle assets were reused. Automated checks covered surface transitions, automatic shifts, braking, reverse, turning, collision, reset and track contact. Tests at 30/60/120/144 updates per second produced the same simulated course time; these are not display-FPS measurements.
+The original A/D-from-rest failure remains corrected. Independent running-gear review found an end-wheel speed mismatch; it was corrected with a regression that failed before and passed afterward. Guarded Editor, Development, Shipping and cook passed. Geometry sweeps checked the new original moving parts. Model checks at 30/60/120/144 update rates preserve the handling and course time; these are not display-FPS measurements.
 
-Packaged Development course/input checks and a 1,500-frame boot CSV recording exited normally. Native Shipping checks covered launch, course entry, mouse view, reset, menus and exit with code 0. All 3,097 ZIP files matched the pristine Shipping stage. The five release assets' server digests matched local files, and anonymous download access and the public checksum were verified.
+Eleven packaged Development scenarios covered movement, forward/reverse track animation, the stopped inside track, braking, reset, pause and boot CSV recording. Native Shipping checks covered Workshop/orbit, Settings, F10 exclusion, course entry, mouse look, reset at rest, pause/resume, return and normal Exit with code 0. No security prompt obstructed the final run. Instant W/D taps did not demonstrate movement: sustained hardware driving, moving gear in Shipping, reset from displacement and held-key focus transitions remain unverified. Motion evidence is from packaged Development.
+
+All 3,129 ZIP files matched pristine Shipping. The release includes actual game captures, notes and a checksum. Earlier previews are preserved.
 
 **Initial owner handling feedback is positive.** After the movement correction, the owner reported that the handling feels good. Automated sustained-input checks use Unreal's injected bindings; exhaustive hardware-key and focus-transition coverage remains open. Milestone acceptance and approval for the proposed 0.0.3 aiming/firing/sound scope are still pending.
 
 **Frame pacing remains unresolved.** Its owner-approved deferral extends through 0.0.2, with review before 0.0.3 and earlier reassessment if driving is disrupted. Further deferral requires a recorded reason and checkpoint. No performance-fix or final FPS-target claim is made. Testing is on one Windows PC; extended physical-input edge cases remain unverified.
 
-Tracks and suspension are static visual assemblies over an analytical prototype surface. No aiming, firing, combat, sound, multiplayer or progression is included. Owner playtesting and milestone acceptance are pending. No 0.0.3 work has begun.
+Tracks now move around rigid loops with fixed wheel centres over an analytical prototype surface; detailed suspension and dynamic track conformity are deferred. Repeated tread patterns can alias at speed. No aiming, firing, combat, sound, multiplayer or progression is included. Owner playtesting and milestone acceptance are pending. No 0.0.3 work has begun.
 
 ## Project updates
 
