@@ -4,42 +4,42 @@ An independent standalone Windows PC game, built with Unreal Engine 5.9 and C++.
 
 ## Download and play
 
-**[Download 0.0.2 Preview 8 for Windows — about 335 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.2-preview.8/ArmoredCombat-0.0.2-Win64.zip)**
+**[Download 0.0.2 Preview 9 for Windows — about 335 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.2-preview.9/ArmoredCombat-0.0.2-Win64.zip)**
 
-Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Choose **Test drive** in the workshop. [Release notes, actual game images, checksum and limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2-preview.8).
+Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extracted files together. Unreal Editor and T3 Code are unnecessary. Choose **Test drive** in the workshop. [Release notes, source-rig study, checksum and limitations](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2-preview.9).
 
 ## Current preview
 
-**Preview 8 corrects the original T-26 Model 1938's principal profile proportions.** A higher belly, lower bogie hubs, higher deck/fighting compartment/turret axis, shorter gun projection and revised turret taper, offset and bustle follow scaled comparisons against the owner's target views. Fixed yokes and end-wheel faces were rebuilt; roof hatches were enlarged and repositioned after independent review. The external antenna ring/supports and twin gun lamps remain absent. Hatches, periscopes and the covered hull headlight remain. These are original prototype assets; the comparisons are visual estimates, not surveyed factory measurements. A near-top muzzle-projection difference remains unresolved under the unknown reference camera/gun pose. This is not an exact all-view match.
+Preview 9 adds articulated T-26 Model 1938 bogies, paired wheel rockers and quarter-elliptic spring packs. The spring roots move with the castings; overlapping free sections approximate bending. Wheels and lower tracks follow terrain, with bounded aggregate hull heave, pitch and roll. Spring tuning is estimated, not historically measured. This is a prototype with no physical track chain, individual wheel-load or leaf-stress simulation.
 
-Drive the tank in third person on the small original course: accelerate, turn from rest, steer while moving, brake and reverse with automatic gears. Road, field and mud responses, a rise, obstacles, boundaries, telemetry and reset are included. A/D alone powers the outer track around the braked inside track. Moving turns lose speed; reverse steering follows travel direction.
+The owner deferred the remaining model-shape discrepancy. A08 body forms remain the working baseline without visual acceptance or historical dimensional certification. External antenna ring/supports and twin gun lamps remain absent. Hatches, periscopes and covered hull headlight remain. Assets are original; earlier previews are preserved.
 
-Road wheels, return rollers, sprockets, idlers and raised tread segments follow signed left/right travel. The inside track stays still during a tight turn; pause stops animation and reset restores its pose. The reconstructed rigid running gear remains simplified. Detailed suspension articulation, sag and tracks conforming to bumps are deferred. The garage retains tank-focused orbit and zoom.
+Drive in third person on a small original course with road, field, mud, a rise, obstacles, boundaries, telemetry and reset. Accepted acceleration, braking, reverse, automatic gears and horizontal steering are unchanged. A/D alone powers the outer track around the braked inside track; moving turns lose speed and reverse steering follows travel direction. Independent wheel/track phase follows signed distance. Garage orbit and zoom remain available.
 
-**Shipping now has an optional headless shutdown route.** An explicit whole-second duration from 1 through 30 requires unattended, non-rendering NullRHI/null-application mode. It checks Workshop assets, then requests normal shutdown. Normal play is unchanged when the option is absent. Development gameplay test commands remain excluded from Shipping.
+Shipping retains an explicit opt-in headless shutdown route for unattended, non-rendering NullRHI/null-application operation. It checks Workshop assets and requests normal shutdown. Normal play is unchanged when absent; Development gameplay automation remains excluded from Shipping.
 
 ## Controls
 
-W accelerates forward. S brakes then reverses. A/D turn from rest and steer while moving. Space brakes and holds against throttle or steering. Move the mouse to look around the tank. R resets the vehicle, clock and chase view. Esc opens/resumes the menu; use Return to workshop or Exit there.
+W accelerates forward. S brakes then reverses. A/D steer or turn from rest. Space brakes and holds against throttle or steering. Mouse looks around, R resets vehicle/clock/chase view, and Esc opens or resumes the menu. Use Return to workshop or Exit there.
 
-Garage: left-drag to orbit, scroll to zoom. Settings remains a placeholder. Crossing the outer amber boundary resets the driving course.
+Garage: left-drag to orbit, scroll to zoom. Settings remains a placeholder. Crossing the outer amber boundary resets the course.
 
 ## Verification and limits
 
-Independent source/model review inspected the saved references and final renders, confirmed fitting exclusions and matching geometry contracts, and found no blocking issue. Guarded builds, import, cook and staging passed. All **3,303 ZIP files** matched pristine Shipping. Public asset hashes, anonymous ZIP access and the checksum were verified. Earlier previews are preserved.
+Independent source review required and verified corrections to spring mounting, track tangent/clearance, cache invalidation and fail-closed test assertions. Guarded builds, import, cook and staging passed. Parent matched all **3,353 ZIP files** against pristine Shipping and screened archive paths. Public asset digests, anonymous ZIP access and checksum were verified.
 
-All nine Shipping checks behaved as expected: normal headless startup/exit, invalid durations, missing hull, stale evidence and timeout cleanup. Positive startup/exit runs returned code 0 with a fresh process-bound Workshop-readiness report, without an observed window or forced cleanup. Exit code alone is insufficient.
+Four live Development headless runs at configured caps 30/60/120/144 each passed 17 ordered steps and 362 loaded suspension poses. Actual transforms checked pins, spring root/junction/eye, wheel rims, wheel/backing separation, track clearance and the cache regression. Four-rate model regressions and 22 monitor assertions passed. Every simulated course finish remained 20.566667 seconds. Barrier observations stayed within unchanged accepted bounds. These are not display-FPS measurements or continuous collision proof.
 
-All 17 live Development headless steps passed at each configured cap 30/60/120/144, checking movement, 248 gear transforms, body support, collision, pause, reset, camera logic and scene travel. Every simulated course finish was 20.566667 seconds; observed stops stayed inside the validated contact window. Four-rate model regressions, sampled actual-vertex terrain checks and 19 monitor assertions passed. Accepted driving and signed track algorithms are unchanged. These are not display-FPS measurements.
+All ten Shipping expected outcomes passed: normal headless startup/exit, four invalid durations, missing hull, missing spring mesh, stale evidence and timeout cleanup. Positive cases require fresh process-bound readiness and normal exit; exit code alone is insufficient.
 
-**The headless runs used no desktop control or hardware input.** They do not verify rendering, physical controls, focus, interactive Shipping menus or graphics performance. Attached images are background Blender renders of the new source model, not screenshots of the packaged game. Previous native checks apply to their exact earlier builds. Sustained hardware-key/focus coverage remains open. Collision uses discrete fixed steps; camera solids approximate the revised forms and omit small fittings. Repeated tread patterns can alias at speed. Sampled geometry sweeps do not prove continuous pairwise clearance.
+**No desktop control or hardware input was used.** This build's rendering, interactive Shipping UI, native controls/focus, graphics performance and subjective suspension feel remain unverified. The attached Blender source-rig study is not a packaged-game screenshot. Previous native checks apply only to their earlier builds. Camera collision uses conservative prototype geometry; tread patterns can alias at speed.
 
-**Frame pacing remains unresolved.** Its owner-approved deferral extends through 0.0.2, with review before 0.0.3 and earlier reassessment if driving is disrupted. Further deferral requires a recorded reason and checkpoint. No performance-fix or final FPS-target claim is made. Testing is on one Windows PC.
+**Frame pacing remains unresolved.** FND-001 is deferred through 0.0.2, with review before 0.0.3 and earlier reassessment if driving is disrupted. Further deferral requires a recorded reason and checkpoint. No performance-fix or final FPS-target claim is made. Testing is on one Windows PC.
 
-The owner reported positive handling feedback after preview 2. Preview 8 playtesting and formal milestone acceptance remain pending. No aiming, firing, combat, audio, multiplayer, progression or 0.0.3 implementation is included.
+Earlier handling feedback was positive. Preview 9 playtesting, formal milestone acceptance and 0.0.3 approval remain pending. No aiming, firing, combat, audio, multiplayer or progression is included.
 
 ## Project updates
 
-Tested Windows downloads, release notes and accurate status are maintained here after verified changes. Native Unreal source and private planning/evidence remain local. Release notes identify the game source checkpoint. GitHub's automatic Source code archives contain the public repository snapshot, not the playable Windows build.
+Verified Windows downloads, release notes and accurate status are maintained here. Native Unreal source and private planning/evidence remain local. Release notes identify source checkpoints. GitHub's automatic Source code archives contain the public repository snapshot, not the Windows game.
 
-The previous top-down browser arena has been retired; it is unrelated to this game's approved gameplay. Its original source remains in Git history.
+The retired top-down browser arena is unrelated to this game's approved gameplay; its original source remains in Git history.
