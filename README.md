@@ -10,6 +10,8 @@ Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extra
 
 ## Current preview
 
+**Basic running-gear animation is approved and in progress within 0.0.2.** The next visual pass adds moving tracks, road wheels, sprockets and idlers driven by actual left/right travel. The current preview 2 download still uses static running-gear visuals. Detailed suspension articulation and 0.0.3 remain outside this approval.
+
 **Preview 2 includes the T-26 movement correction.** A/D alone now initiates a tight powered turn around the braked inside track. Moving turns lose speed, reverse steering follows travel direction, and the provisional configuration has five forward gears with a 3 km/h reverse limit.
 
 Drive the original refined T-26 in third person: accelerate, turn from rest, steer while moving, brake, reverse and use automatic gears. The small original course has road, field and mud responses, a rise, barriers, boundaries and reset. The compact display shows speed, gear, surface and simulated time to the 110 m finish. The garage retains its tank-focused orbit and zoom.
