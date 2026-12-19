@@ -16,9 +16,9 @@ The original workbench, cabinet, crate, service barrel, training ramp and concre
 
 The guarded Editor, Development, Shipping, cook and staging pipeline passed. Eight automated camera/UI steps, ten rendered-view projections and full-orbit collision suites passed. Source review found no blocking defect. All 3,097 ZIP entries independently matched the extraction. Both exact-hash Shipping launches exited through the menu with code 0. Native input demonstrated overhead and low views, rotation at the pole, departure on the same side, zoom, Settings, scene travel, mouse look, pose restoration and F10 exclusion. No security prompt appeared.
 
-**Input observations and performance issues remain open.** Three injected drags produced no visible turn; the cause is unresolved. Physical feel, sustained held input, beyond-window capture and exact cursor restoration remain unverified. Close zoom can crop the vehicle, and the ceiling limits overhead camera height. Uneven frame pacing and startup CSV profiling remain unresolved. Administrator-dependent diagnosis remains deferred. A short owner camera playtest was reported to work fine; full milestone acceptance remains pending. Testing is on one PC, and this is still milestone 0.0.1.
+**Input observations and performance issues remain open.** Three injected drags produced no visible turn; the cause is unresolved. Physical feel, sustained held input, beyond-window capture and exact cursor restoration remain unverified. Close zoom can crop the vehicle, and the ceiling limits overhead camera height. Frame pacing remains unresolved under its approved deferral. The Development startup-CSV shutdown failure is corrected for the tested direct Windows launch: threaded recording remains enabled, six corrected runs exited normally, and independent review passed. Administrator-dependent diagnosis remains deferred. A short owner camera playtest was reported to work fine; full milestone acceptance remains pending. Testing is on one PC, and this is still milestone 0.0.1.
 
-The frame-pacing investigation has an explicit deferral through 0.0.2, with review before 0.0.3. Further deferral is permitted if needed with a recorded reason and next checkpoint; reassess sooner if playability suffers. The issue remains open and the original performance evidence is preserved. This exception does not defer the separate startup-CSV failure or approve implementation of the next milestone.
+The frame-pacing investigation has an explicit deferral through 0.0.2, with review before 0.0.3. Further deferral is permitted if needed with a recorded reason and next checkpoint; reassess sooner if playability suffers. The issue remains open and the original performance evidence is preserved. The startup-CSV issue has since been corrected within the documented Development scope. Implementation of the next milestone still needs separate approval.
 
 Build tooling now guards the whole pipeline against cooperating overlap and detects unexpected shared-PCH changes. Independent source review, 37 fixture checks and real-engine integration passed. External commands that ignore the lease can still interfere.
 
@@ -27,6 +27,8 @@ Build tooling now guards the whole pipeline against cooperating overlap and dete
 Garage: left-drag over the scene to orbit, scroll to zoom. Drag down to rise overhead and up to descend beside the vehicle; horizontal dragging turns the overhead view. Esc opens the placeholder menu.
 
 Enter test scene opens the inspection range: W/S forward/back, A/D sideways, E/Q up/down and mouse to look. Esc releases the pointer; Back resumes. Return to workshop restores the opening view. Exit closes the game. Settings is a placeholder.
+
+The public Shipping ZIP is unchanged; no new download is required for this Development-only diagnostic correction.
 
 ## Project updates
 
