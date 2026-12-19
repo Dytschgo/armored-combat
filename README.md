@@ -10,7 +10,7 @@ Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extra
 
 ## Current preview
 
-**Basic running-gear animation is approved and in progress within 0.0.2.** The next visual pass adds moving tracks, road wheels, sprockets and idlers driven by actual left/right travel. The current preview 2 download still uses static running-gear visuals. Detailed suspension articulation and 0.0.3 remain outside this approval.
+**Basic running-gear animation is implemented locally within 0.0.2; the new download is held for final native verification.** Moving tracks, road wheels, return rollers, sprockets and idlers follow actual left/right travel, including a stopped inside track during a tight turn. Guarded builds, geometry checks and eleven packaged Development scenarios passed; all 3,129 candidate ZIP files matched Shipping. A Windows Security dialog naming Microsoft .NET Host blocked final native interaction; it has not been attributed to the game. The current preview 2 download still uses static running-gear visuals. Detailed suspension articulation and 0.0.3 remain outside this approval.
 
 **Preview 2 includes the T-26 movement correction.** A/D alone now initiates a tight powered turn around the braked inside track. Moving turns lose speed, reverse steering follows travel direction, and the provisional configuration has five forward gears with a 3 km/h reverse limit.
 
