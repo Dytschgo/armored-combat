@@ -10,6 +10,8 @@ Extract the entire ZIP into a fresh folder and open **Play.cmd**. Keep all extra
 
 ## Current preview
 
+**Handling correction in progress:** stationary A/D turning is not yet available in preview 1. The corrected build will be published after verification; the current download remains unchanged.
+
 Drive the original refined T-26 in third person: accelerate, steer, brake, reverse and use automatic gears. The small original course has road, field and mud responses, a rise, barriers, boundaries and reset. The compact display shows speed, gear, surface and simulated time to the 110 m finish. The garage retains its tank-focused orbit and zoom.
 
 The T-26 now has clearer turret, mantlet, bogie, fender, hatch and rear-deck details. It represents an intact vehicle; the museum references' damage and heavy corrosion were excluded. Historical variant, exact fittings and handling values remain provisional. Simple geometry and materials are temporary; grounded historical realism remains the longer-term direction.
@@ -22,7 +24,7 @@ Garage: left-drag to orbit, scroll to zoom. Settings remains a placeholder. Cros
 
 ## Verification and limits
 
-The guarded Editor, Development, Shipping, vehicle import, cook and staging passed. Independent source review found no remaining actionable game-code defect. Automated checks covered surface transitions, automatic shifts, braking, reverse, turning, collision, reset and track contact. Tests at 30/60/120/144 updates per second produced the same simulated course time; these are not display-FPS measurements.
+The guarded Editor, Development, Shipping, vehicle import, cook and staging passed. The initial source review passed. Subsequent owner feedback reproduced a handling issue: A/D alone cannot start a turn from rest. A 0.0.2 correction is in progress, covering stationary turning, turning load, reverse behavior and gearing. The current download still contains that issue. Automated checks covered surface transitions, automatic shifts, braking, reverse, turning, collision, reset and track contact. Tests at 30/60/120/144 updates per second produced the same simulated course time; these are not display-FPS measurements.
 
 Packaged Development course/input checks and a 1,500-frame boot CSV recording exited normally. Native Shipping checks covered launch, course entry, mouse view, reset, menus and exit with code 0. All 3,097 ZIP files matched the pristine Shipping stage. The five release assets' server digests matched local files, and anonymous download access and the public checksum were verified.
 
