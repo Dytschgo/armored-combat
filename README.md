@@ -1,20 +1,21 @@
-# Armored Combat 0.0.3 Preview 2
+# Armored Combat 0.0.3 Preview 3
 
-[Download the Windows playtest](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.3-preview.2/ArmoredCombat-0.0.3-Win64.zip) · [Watch the firing comparison](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.3-preview.2/ArmoredCombat-0.0.3-T26-Firing.mp4)
+[Download Preview 3 for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.3-preview.3/ArmoredCombat-0.0.3-Win64.zip)
 
-## Try the T-26 at the range
+Extract the whole ZIP into a new folder, run **Play.cmd** and choose **Test drive**. Right-click to enter the T-26 gunner sight.
 
-Extract the whole ZIP to a fresh folder. Run `Play.cmd` and select **Test drive**. For the seven-surface course, run `Play-Physics.cmd`.
+### Sight changes
 
-1. Aim at the plate ahead. Right-click for the fixed-power TOP sight and left-click to fire.
-2. Press **V** to change the next shell. Compare the barrel travel and return for AP and FRAG. The sight is set for each round at 100 m on level ground. The first plate at spawn is farther away, so expect some drop.
-3. Drive across the range and fire to the side. The pale ring shows where you asked the turret to aim. The amber cross follows the actual barrel and does not correct for drop. Movement carries into the shot.
+- Crossing a target edge no longer pulls the exterior aim markers toward the nearest surface. The pale ring shows the requested direction. The amber cross shows the barrel direction.
+- The TOP cross stays centered. **Page Up** and **Page Down** adjust the sight manually in 50 m steps from **DIRECT** to **300 m**. DIRECT looks parallel to the barrel.
+- **V** changes ammunition without changing the sight. Each range step uses the selected shell’s scale. To switch scales at the same distance, step down and back up.
 
-The barrel now has a visible opening and slides back under recoil. The hull and suspension respond to the selected round. The film pairs exterior and sight footage from scripted game runs. Recoil timing and hull response are estimates. The bright core of the muzzle flash can appear a few pixels clear of the rim in a low-frame-rate close-up.
+The sight still moves with the hull and gun. Allow for traverse time, mechanical stops, recoil and motion. The dial uses a level-ground practice zero. Close shots can land off the cross because the sight sits beside the barrel.
 
-This is a single-player practice build. Damage and multiplayer are outside this preview. Please report control feel, sound and stutters, especially during the first burst or on hills. Displayed 120 FPS remains unverified. Stable stays at 0.0.2.
+This is a local practice build. Stable remains 0.0.2.
 
-## File checks
+### Download verification
 
-- Windows ZIP · 352,599,065 bytes · 3,528 files · SHA-256 `ebd55b33742550535b6278c520cc42dd13bedefb5fb5e351c452e78d37d54539`
-- Silent MP4 · 1080p60 · SHA-256 `29b41b5c3eb0ef2b42276ca94681855fa29a9fdf5256a851e19b32865f78e28a`
+352,563,041 bytes and 3,528 files.
+
+SHA-256 `b1f7e759cf789842f41cc6f4ce19d2ef74be9f34bcc948439db74492e1423836`
