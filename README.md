@@ -1,32 +1,30 @@
-# Armored Combat 0.0.2 · First Drive
+# Armored Combat 0.0.3 Preview 1 - Gun Handling
 
-**[Download Armored Combat 0.0.2 for Windows (64-bit) · 352.5 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.2/ArmoredCombat-0.0.2-Win64.zip)**
+**[Download Armored Combat 0.0.3 Preview 1 for Windows 64-bit · 352.6 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.3-preview.1/ArmoredCombat-0.0.3-Win64.zip)**
 
-This is the final 0.0.2 release of First Drive. Drive the T-26 Model 1938, inspect it in the workshop and test the suspension on uneven ground. The game runs offline with one player-controlled tank.
+Drive the T-26 Model 1938 over uneven ground and try the gunner’s sight. This offline, single-player preview adds a practice range, a fixed 2.5× TOP sight, a 45 mm main gun and a machine gun. The gun and sight follow the tank’s suspension. You can see impacts on steel and soil. Vehicle damage is outside this preview.
 
-### What changed since Preview 13
+[Watch the 33-second rough-ground comparison](https://github.com/Dytschgo/armored-combat/releases/download/video-0.0.3-t26-rough-ground/ArmoredCombat-0.0.3-T26-Rough-Ground.mp4)
 
-- The game reuses terrain queries and checks fewer nearby track positions when placing the road wheels. This reduces CPU work while preserving the driving model and suspension motion.
-- The renderer keeps track of moving parts between frames and checks visibility as the camera moves.
-- The vehicle model, controls and both driving courses carry over from Preview 13.
+### Start playing
 
-### How to play
+1. Download **ArmoredCombat-0.0.3-Win64.zip** above. GitHub’s automatic source archives contain only project information.
+2. Extract the entire ZIP into a new folder and keep the files together.
+3. Run **Play.cmd**, then select **Test drive**. A practice plate is straight ahead.
+4. To try the bumps from the video, run **Play-Physics.cmd**. Turn around at spawn and drive about 54 metres. Cross the amber ridges at an angle and keep the mouse still in the sight.
 
-1. Download **ArmoredCombat-0.0.2-Win64.zip** above. GitHub’s automatic source archives contain no playable game.
-2. Extract the entire ZIP into a fresh folder on Windows. Keep the files together.
-3. Open **Play.cmd** for the workshop and select **Test drive**. Turn around at the start and follow **SUSPENSION** to try the bumps.
-4. Open **Play-Physics.cmd** instead for the proving ground with seven surfaces and two grades.
+### Controls
 
-Use **W/S** for forward and reverse, **A/D** to steer, **Space** to brake, **R** to reset and **Esc** for Settings. In the workshop, drag with the left mouse button to orbit and scroll to zoom.
+- **WASD** to drive and steer, **Left Shift** to brake, **Backspace** to reset and rearm.
+- **Mouse** to aim, **right click** to switch sights, **left click** to fire the main gun. Hold **Space** for the machine gun.
+- Hold **C** to look around. **Esc** opens the menu for key bindings and sensitivity.
 
-### Verification and known limits
+### Playtest notes
 
-Automated driving checks passed at 60 and 120 Hz. The packaged Windows executable reached the workshop and exited cleanly in a headless test. These checks cover simulation and startup. Sustained 120 FPS on reference hardware and physical input feel remain unverified.
+The main gun takes time to traverse and reload. Watch the amber cross for the actual gun direction. The optic markings, mount response and sound are provisional. Occasional frame-time spikes and some close-up suspension overlaps remain under investigation. Automated tests covered handling, sight movement and packaged startup. Physical input feel and sustained 120 FPS on reference hardware still need testing.
 
-Occasional frame-time spikes remain under investigation. Some close views of the leaf springs show small visual differences or overlaps. Historical fittings and terrain response are approximations. The tank can stop short of some obstacles on slopes.
+[0.0.2 remains the latest stable build](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2).
 
-**ZIP** · 352,461,374 bytes · 654,889,728 bytes extracted · 3,518 files
+**ZIP** · 352,550,819 bytes · 655,086,722 bytes extracted · 3,522 files
 
-**SHA-256** `6e2f405296a530582f020b93d1709d52f13df8ec7a6e8d5f59f369c222416d54`
-
-[Release page](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2) · [Previous preview](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2-preview.13) · [All releases](https://github.com/Dytschgo/armored-combat/releases)
+**SHA-256** `695e1c0d0e3f9faab9288770d61def809dd8cdb7994a4b265b16f93922b5720f`
