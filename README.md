@@ -1,25 +1,32 @@
-# Armored Combat
+# Armored Combat 0.0.2 · First Drive
 
-**[Download 0.0.2 Preview 13 for Windows](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.2-preview.13/ArmoredCombat-0.0.2-Win64.zip)**
+**[Download Armored Combat 0.0.2 for Windows (64-bit) · 352.5 MB](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.2/ArmoredCombat-0.0.2-Win64.zip)**
 
-[Preview 13 release notes](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2-preview.13) · [Previous Preview 12](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2-preview.12)
+This is the final 0.0.2 release of First Drive. Drive the T-26 Model 1938, inspect it in the workshop and test the suspension on uneven ground. The game runs offline with one player-controlled tank.
 
-The rebuilt T-26 Model 1938 is now in the workshop and on the driving course. This preview adds moving wheels, tracks and leaf springs, three levels of model detail and a revised collision footprint. It keeps the previous driving and steering model.
+### What changed since Preview 13
 
-### Download and play
+- The game reuses terrain queries and checks fewer nearby track positions when placing the road wheels. This reduces CPU work while preserving the driving model and suspension motion.
+- The renderer keeps track of moving parts between frames and checks visibility as the camera moves.
+- The vehicle model, controls and both driving courses carry over from Preview 13.
 
-1. Download **ArmoredCombat-0.0.2-Win64.zip** from Assets. GitHub’s automatic source archives contain no playable game.
-2. Extract the whole ZIP to a fresh folder on Windows.
-3. Run **Play.cmd** for the workshop and Test drive, or **Play-Physics.cmd** to start on the proving course.
+### How to play
 
-Use W/S for forward and reverse, A/D to steer, Space to brake, R to reset and Esc for Settings. In the workshop, drag with the left mouse button to orbit and scroll to zoom.
+1. Download **ArmoredCombat-0.0.2-Win64.zip** above. GitHub’s automatic source archives contain no playable game.
+2. Extract the entire ZIP into a fresh folder on Windows. Keep the files together.
+3. Open **Play.cmd** for the workshop and select **Test drive**. Turn around at the start and follow **SUSPENSION** to try the bumps.
+4. Open **Play-Physics.cmd** instead for the proving ground with seven surfaces and two grades.
 
-### Playtest notes
+Use **W/S** for forward and reverse, **A/D** to steer, **Space** to brake, **R** to reset and **Esc** for Settings. In the workshop, drag with the left mouse button to orbit and scroll to zoom.
 
-- The game is single-player. The tank’s historical fittings and track pitch remain approximations. It may stop short of some obstacles on slopes.
-- Strict spring image comparisons still show differences near overlapping surfaces and edges. Please look for any visible gaps or flicker when driving over bumps.
-- The native 1080p offscreen stress test with 16 vehicles missed the 120 FPS target. Frame pacing remains under review.
-- Automated driving and camera tests ran in Development. All ten headless Shipping checks passed. Physical controls, on-screen Shipping rendering and sustained 120 FPS remain unverified.
+### Verification and known limits
 
-**Windows ZIP** · 352,399,684 bytes · 654,821,020 bytes extracted · 3,518 files  
-**SHA-256** `afbb3fdcb676aff25301fd6f151b06b2526d4ef3125587ab8e076ae4251b51b3`
+Automated driving checks passed at 60 and 120 Hz. The packaged Windows executable reached the workshop and exited cleanly in a headless test. These checks cover simulation and startup. Sustained 120 FPS on reference hardware and physical input feel remain unverified.
+
+Occasional frame-time spikes remain under investigation. Some close views of the leaf springs show small visual differences or overlaps. Historical fittings and terrain response are approximations. The tank can stop short of some obstacles on slopes.
+
+**ZIP** · 352,461,374 bytes · 654,889,728 bytes extracted · 3,518 files
+
+**SHA-256** `6e2f405296a530582f020b93d1709d52f13df8ec7a6e8d5f59f369c222416d54`
+
+[Release page](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2) · [Previous preview](https://github.com/Dytschgo/armored-combat/releases/tag/v0.0.2-preview.13) · [All releases](https://github.com/Dytschgo/armored-combat/releases)
