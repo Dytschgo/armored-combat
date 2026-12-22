@@ -1,21 +1,27 @@
-# Armored Combat 0.0.3 Preview 6
+# Armored Combat 0.0.3 Preview 7
 
-[Download Preview 6 for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.3-preview.6/ArmoredCombat-0.0.3-Win64.zip)
+[Download Preview 7 for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.3-preview.7/ArmoredCombat-0.0.3-Win64.zip)
 
 Extract the entire ZIP into a new folder, run **Play.cmd** and choose **Test drive**.
 
-### T-26 aiming alignment
+### Orange gun indicator
 
-- The gun now turns toward the point under the fixed third-person crosshair, accounting for the camera position. The moving circle shows the actual barrel direction.
-- The gun picks its target point when you move the mouse. After driving, move the mouse slightly to aim at what is now under the crosshair.
-- Right-click to switch between third person and the gunner's sight. Both views keep the same aiming point when it is visible and within the gun's limits.
-- Shots leave the muzzle with a small spread around the actual barrel direction. The spread is provisional for playtesting. Allow for gun lag, sway and shell drop.
-- Range adjustment stays manual with **Page Up** and **Page Down**. Aiming does not automatically correct for shell drop.
+- The moving orange circle now marks the first surface straight along the barrel. It ignores your own tank. When nothing is ahead, it marks a point 10 km away.
+- The fixed crosshair still shows where you are aiming. When the gun has caught up on a clear shot, the circle settles on the crosshair.
+- This changes the display only. Aiming, gun movement, camera and shots work as in Preview 6.
+
+### Known limits
+
+- The circle jumps between near and far surfaces when the barrel crosses an edge.
+- It does not predict the impact. Shell drop, spread and vehicle movement still shift the shot.
+- If something hides the marked surface from the camera, the circle appears over it.
+- The circle can overlap the reload timer.
+- Checked with automated tests. Mouse feel and frame rate on a display have not been tested. Stutter is a known open issue.
 
 This is a single-player practice build. Stable remains 0.0.2.
 
 ### Windows ZIP verification
 
-352,584,521 bytes, 3,528 files
+352,572,801 bytes, 3,528 files
 
-SHA-256    3d195b6fe88f84835409130cfa992578b5c00a4e9dd46f2367e7e93df5cecf3c
+SHA-256    c810586415cf9911c529ee3c78fb333726e48ab65b3cc257692b7aaa148676fc
