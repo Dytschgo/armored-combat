@@ -1,19 +1,21 @@
-# Armored Combat 0.0.3 Preview 5
+# Armored Combat 0.0.3 Preview 6
 
-[Download Preview 5 for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.3-preview.5/ArmoredCombat-0.0.3-Win64.zip)
+[Download Preview 6 for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.3-preview.6/ArmoredCombat-0.0.3-Win64.zip)
 
 Extract the entire ZIP into a new folder, run **Play.cmd** and choose **Test drive**.
 
-### Switching aiming views
+### T-26 aiming alignment
 
-Aim the central cross at a practice plate. Right-click to enter the T-26 gunner's sight and right-click again to return to third person. With the tank stationary and the mouse still, the same point stays centered across switches when both views have a clear line of sight and the gun can reach it.
-
-**GUN ALIGNING** means the gun is still catching up. Firing always uses the actual barrel direction. The gun still moves with the hull. Allow for the offset between the sight and the barrel, and for shell drop. Use **Page Up** and **Page Down** to adjust the sight manually.
+- The gun now turns toward the point under the fixed third-person crosshair, accounting for the camera position. The moving circle shows the actual barrel direction.
+- The gun picks its target point when you move the mouse. After driving, move the mouse slightly to aim at what is now under the crosshair.
+- Right-click to switch between third person and the gunner's sight. Both views keep the same aiming point when it is visible and within the gun's limits.
+- Shots leave the muzzle with a small spread around the actual barrel direction. The spread is provisional for playtesting. Allow for gun lag, sway and shell drop.
+- Range adjustment stays manual with **Page Up** and **Page Down**. Aiming does not automatically correct for shell drop.
 
 This is a single-player practice build. Stable remains 0.0.2.
 
 ### Windows ZIP verification
 
-352,549,474 bytes, 3,528 files
+352,584,521 bytes, 3,528 files
 
-SHA-256    5d7ae0140e88b82dbedba9820388835702fde08aeaa8dbf935d5fad35184c447
+SHA-256    3d195b6fe88f84835409130cfa992578b5c00a4e9dd46f2367e7e93df5cecf3c
