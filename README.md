@@ -1,21 +1,19 @@
-# Armored Combat 0.0.3 Preview 4
+# Armored Combat 0.0.3 Preview 5
 
-[Download Preview 4 for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.3-preview.4/ArmoredCombat-0.0.3-Win64.zip)
+[Download Preview 5 for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.3-preview.5/ArmoredCombat-0.0.3-Win64.zip)
 
 Extract the entire ZIP into a new folder, run **Play.cmd** and choose **Test drive**.
 
-### T-26 aiming and free-look
+### Switching aiming views
 
-- In third person, aim with the fixed pale cross. The amber circle tracks the barrel as the turret catches up and the hull moves. Allow for close-range offset and shell drop.
-- Hold **C** to look around while the gun keeps its last command relative to the hull. **Left click** fires the cannon and **Space** fires the machine gun. Both fire along the barrel direction.
-- Release **C** to return to your aim without swinging the turret toward the free-look camera.
+Aim the central cross at a practice plate. Right-click to enter the T-26 gunner's sight and right-click again to return to third person. With the tank stationary and the mouse still, the same point stays centered across switches when both views have a clear line of sight and the gun can reach it.
 
-The gunner sight stays manual. Right-click to enter it. Use **Page Up** and **Page Down** for 50 m steps or **Backspace** for DIRECT.
+**GUN ALIGNING** means the gun is still catching up. Firing always uses the actual barrel direction. The gun still moves with the hull. Allow for the offset between the sight and the barrel, and for shell drop. Use **Page Up** and **Page Down** to adjust the sight manually.
 
 This is a single-player practice build. Stable remains 0.0.2.
 
 ### Windows ZIP verification
 
-352,570,645 bytes, 3,528 files
+352,549,474 bytes, 3,528 files
 
-SHA-256    e689a067caa54418eac004e7b508b73df7895d9eb5880fa3e597d2c681f7fc44
+SHA-256    5d7ae0140e88b82dbedba9820388835702fde08aeaa8dbf935d5fad35184c447
