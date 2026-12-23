@@ -1,55 +1,45 @@
-# Armored Combat 0.0.4b
+# Armored Combat 0.0.4b Preview 2
 
-[Download Armored Combat 0.0.4b for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.4b/ArmoredCombat-0.0.4b-Win64.zip)
+[Download Armored Combat 0.0.4b Preview 2 for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.4b-preview.2/ArmoredCombat-0.0.4b-Win64.zip)
 
 Development build for testing. The stable version is 0.0.3.
 
 Extract the entire ZIP into a new folder. Run **Play.cmd**.
 
-### New: armour of the T-26 Model 1938
+The ZIP has the same file name as the first 0.0.4b, and the game still shows 0.0.4b. Keep the two in separate folders.
 
-- The tank now has armour data: 52 plates with ID, thickness, material, inclination, joints and layers. It is separate from the picture.
-- **Armour view, key N**, in the workshop and on the test drive. Off at every start. Colours show the thickness.
-- Workshop: point at a plate. Test drive: hold **C** and look at the tank.
-- The turret front was corrected. The front shield is now fixed to the turret and only the mask moves with the gun.
-- Driving, aiming, shells and flight are unchanged.
+### Changed: armour hits across a seam
 
-| Region | Thickness |
-|---|---|
-| Vertical hull walls, superstructure | 15 mm, documented |
-| Hull floor, engine louvres | 6 mm and 10 mm, documented |
-| Hull roof and deck | 10 mm, secondary source |
-| Conical turret walls | 15 mm, secondary source |
-| Turret roof, hatches, front shield, gun mask | 10 to 15 mm, estimates |
-| Cover strips, mask sides, guard under the barrel | unknown, and shown as unknown |
+- When a line of fire runs exactly inside a flat armour surface and crosses the seam between two joined plates, that place now counts as one hit. The first 0.0.4b could count it twice.
+- Separate armour layers still count separately. So do the way in and the way out.
+- Each armour hit is now marked internally as passing through, grazing or lying in the plate. Nothing in the game uses this yet.
+- **You will not see a difference while playing.** Armour shapes, thicknesses, driving, aiming, shells and the armour view are unchanged.
+
+### Worth trying
+
+- Armour view: key **N**. In the workshop, point at a plate. On the test drive, hold **C** and look at the tank.
+- Driving, aiming and firing should feel the same as in the first 0.0.4b.
 
 ### Tests
 
-- 189,000 random lines through the tank, compared with a separate calculation: same plates, none counted twice, none lost.
-- Turret and mask follow the gun in every tested position.
-- Damaged armour files are refused. All 0.0.4a checks were repeated.
+- 231,000 earlier test lines repeated: 90 wrong answers corrected, all others identical.
+- A new separate calculation finds no wrong hits in 222,000 lines through the tank. For 112 of them it cannot tell whether one or two hits is right.
+- All automatic game checks were repeated and passed.
 
 ### Known limits
 
-- Lines exactly inside a flat plate and across a joint: 1 in 1,000 names both joined plates.
+- A line that runs along one plate and ends at the edge of another still counts both. This is about 7% of lines aimed exactly along a face, and practically never an ordinary shot. The first 0.0.4b notes gave too low a number.
+- An armour query takes slightly longer than before, about 7 millionths of a second for an ordinary line.
 - Shots still do no damage. Penetration, ricochet, fragments and crew are not in this version.
-- Inclinations come from a line drawing. No factory armour drawing was found.
-- The hull sits about 4 cm higher than in the 1936 manual.
+- Some thicknesses are estimates or unknown, as listed for the first 0.0.4b.
 - Tested automatically, not yet by hand. Stutter is a known open issue.
 
-### Sources
+### Source
 
-- P. Ievlev, Tank T-26, Voenizdat 1936, pp. 9 and 157
-- [Tank T-26, service manual, Voenizdat 1940](https://djvu.online/file/eCSdnwamlltjf), pp. 33 to 37
-- [Tekhnika i Vooruzhenie, 1993](https://armor.photos/Tanks/BeforeWWII/T26/tv1_93.php), turret plates
-- A. Solyankin and others, table [quoted by Wikipedia](https://ru.wikipedia.org/wiki/%D0%A2-26)
-- M. Kolomiets, T-26, hull and plate process
-- [valka.cz, T-26 model 1938](https://www.valka.cz/T-26-model-1938-t85684), cross-check
+- [Woop, Benthin and Wald, Watertight Ray/Triangle Intersection, 2013](https://jcgt.org/published/0002/01/05/)
 
 ### Windows ZIP verification
 
-353,394,084 bytes, 3,548 files
+353,411,270 bytes, 3,548 files
 
-SHA-256    11b86f51c0c9849928f18a9a6ebe535ffb4105c4ff87011f8948eaf6137c9e28
-
-Built from private source checkpoint 9b2157cdb02e21cd674ddb88ad1001002501290d
+SHA-256    747fe6091dde68e3aa1e021508df9478a386585b3472052697a6875da48676f3
