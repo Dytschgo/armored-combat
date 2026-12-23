@@ -1,46 +1,55 @@
-# Armored Combat 0.0.4a
+# Armored Combat 0.0.4b
 
-[Download Armored Combat 0.0.4a for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.4a/ArmoredCombat-0.0.4a-Win64.zip)
+[Download Armored Combat 0.0.4b for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.4b/ArmoredCombat-0.0.4b-Win64.zip)
 
 Development build for testing. The stable version is 0.0.3.
 
-Extract the entire ZIP into a new folder. Run **Play.cmd** and choose **Test drive**, or run **Play-Physics.cmd** for the course with slopes and different surfaces.
+Extract the entire ZIP into a new folder. Run **Play.cmd**.
 
-### New: three shells
+### New: armour of the T-26 Model 1938
 
-| Shell | Type | Mass | Muzzle speed | Fall at 500 m |
-|---|---|---|---|---|
-| B-240 | APHE | 1.425 kg | 760 m/s | 2.3 m |
-| BR-240 | APHE-T, tracer | 1.43 kg | 760 m/s | 2.3 m |
-| O-240 | HE-Frag | 2.135 kg | 335 m/s | 12.2 m |
+- The tank now has armour data: 52 plates with ID, thickness, material, inclination, joints and layers. It is separate from the picture.
+- **Armour view, key N**, in the workshop and on the test drive. Off at every start. Colours show the thickness.
+- Workshop: point at a plate. Test drive: hold **C** and look at the tank.
+- The turret front was corrected. The front shield is now fixed to the turret and only the mask moves with the gun.
+- Driving, aiming, shells and flight are unchanged.
 
-- All shells use one flight simulation with gravity and air drag. It gives the same result at any frame rate.
-- B-240 and BR-240 fly almost the same. BR-240 leaves a tracer, pale red against the daylight haze.
-- 8 of each. The panel shows what is loaded, what comes next and what is left.
-- A loaded shell has to be fired before another type goes in. Choosing another one during loading starts the 4 seconds again.
-- The range dial of the sight now includes air drag. It uses the scale of the loaded shell. You still set it yourself.
+| Region | Thickness |
+|---|---|
+| Vertical hull walls, superstructure | 15 mm, documented |
+| Hull floor, engine louvres | 6 mm and 10 mm, documented |
+| Hull roof and deck | 10 mm, secondary source |
+| Conical turret walls | 15 mm, secondary source |
+| Turret roof, hatches, front shield, gun mask | 10 to 15 mm, estimates |
+| Cover strips, mask sides, guard under the barrel | unknown, and shown as unknown |
 
-### Controls
+### Tests
 
-- **1, 2, 3** choose the next shell, **V** steps through them. You can change all four in the menu
-- Left button fires, Space fires the machine gun
-- Right button opens the sight, Page Up and Page Down set its range
-- W, A, S, D drive, Left Shift brakes, Backspace resets and refills
+- 189,000 random lines through the tank, compared with a separate calculation: same plates, none counted twice, none lost.
+- Turret and mask follow the gun in every tested position.
+- Damaged armour files are refused. All 0.0.4a checks were repeated.
 
 ### Known limits
 
-- Shots do no damage. Penetration, explosions and fragments are not in this version.
-- Masses and muzzle speeds are set. Air drag is an estimate, least certain for the two armour-piercing shells.
-- Machine gun bullets still fly without air drag.
-- The farthest target stands about 130 m from the start. There the O-240 falls about 0.8 m, the other two about 0.15 m.
-- Tested automatically, not yet by hand.
-- Stutter is a known open issue. No frame rate is promised.
-- The sounds, sights and some gun values are provisional.
+- Lines exactly inside a flat plate and across a joint: 1 in 1,000 names both joined plates.
+- Shots still do no damage. Penetration, ricochet, fragments and crew are not in this version.
+- Inclinations come from a line drawing. No factory armour drawing was found.
+- The hull sits about 4 cm higher than in the 1936 manual.
+- Tested automatically, not yet by hand. Stutter is a known open issue.
+
+### Sources
+
+- P. Ievlev, Tank T-26, Voenizdat 1936, pp. 9 and 157
+- [Tank T-26, service manual, Voenizdat 1940](https://djvu.online/file/eCSdnwamlltjf), pp. 33 to 37
+- [Tekhnika i Vooruzhenie, 1993](https://armor.photos/Tanks/BeforeWWII/T26/tv1_93.php), turret plates
+- A. Solyankin and others, table [quoted by Wikipedia](https://ru.wikipedia.org/wiki/%D0%A2-26)
+- M. Kolomiets, T-26, hull and plate process
+- [valka.cz, T-26 model 1938](https://www.valka.cz/T-26-model-1938-t85684), cross-check
 
 ### Windows ZIP verification
 
-353,070,805 bytes, 3,538 files
+353,394,084 bytes, 3,548 files
 
-SHA-256    72a51851d248370a9d65a7c9c0d9eabad24c73e232d42380f736629e4c4f3719
+SHA-256    11b86f51c0c9849928f18a9a6ebe535ffb4105c4ff87011f8948eaf6137c9e28
 
-Built from private source checkpoint 759d0fd3675d8ad9d91b1db8d73b9ae6a8e3fcbf
+Built from private source checkpoint 9b2157cdb02e21cd674ddb88ad1001002501290d
