@@ -1,52 +1,55 @@
-# Armored Combat 0.0.4b Preview 3
+# Armored Combat 0.0.4b Preview 4
 
-[Download Armored Combat 0.0.4b Preview 3 for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.4b-preview.3/ArmoredCombat-0.0.4b-Win64.zip)
+[Download Armored Combat 0.0.4b Preview 4 for Windows (64-bit)](https://github.com/Dytschgo/armored-combat/releases/download/v0.0.4b-preview.4/ArmoredCombat-0.0.4b-Win64.zip)
 
 Development build for testing. The stable version is 0.0.3.
 
-Extract the entire ZIP into a new folder. Run **Play.cmd**.
+Extract the entire ZIP into a new folder. Run **Play.cmd**. Play-Physics.cmd opens the course with seven surfaces.
 
 The ZIP has the same file name as the earlier 0.0.4b builds, and the game still shows 0.0.4b. Keep them in separate folders.
 
-### Changed: turret roof and hatches
+### New: provisional sounds
 
-- Both hatch lids are now solid parts in the shape you see. Before, flat shots could pass under the round lid, and the rectangular lid stuck out at its corners.
-- Both hatches now have a rim, with its own armour data.
-- The ventilation cap over the gun is now a part of its own.
-- The roof is open under the lids and the cap. At the edge of a hatch, lid, rim and roof each count once.
-- The upper edge of the turret side walls moved by up to 0.15 mm to meet the roof.
-- Driving, aiming, shells and the look of the tank are unchanged.
+**These sounds are generated interpretations, not recordings of a T-26.** The game says so in the menu and in the workshop. They can be replaced later.
+
+- Engine, tracks, gearbox and gear changes, suspension on rough ground, brakes, and the ground: firm, loose or wet.
+- Turret handwheel, and the inside of the tank in the gun sight.
+- Each cannon and machine gun shot, the steps of reloading, the breech, hits on steel and earth, quiet surroundings.
+- They follow the real state of the tank. The menu silences them. A reset cuts off shots and knocks, and the engine idles on. The old test tones are gone.
+
+### New: tracks, wheels, suspension and mudguards
+
+- The armour view (**N**) shows them in grey. Point at one for its name, material and everything behind it. They are not armour.
+
+### New: how sure each armour value is
+
+- All 55 plates have a thickness and a class: 22 Verified, 21 Inferred, 12 Provisional, with the reason and evidence.
+- Every value is in the text file `armour.json` and can be corrected without a new build.
+
+Driving, aiming and shells are unchanged.
 
 ### Worth trying
 
-- Press **N** in the workshop for the armour view. Point at the lids, rims, ventilation cap and roof from several sides. The panel lists every layer at that point.
-- On the test drive, press **N**, hold **C** and look at the turret.
+- Drive off, change gears, brake hard, turn on the spot and cross the ridges behind the start.
+- Turn the turret, switch to the sight, fire both guns, then open the menu during a shot.
+- Is anything too loud, too quiet or annoying after a few minutes?
 
 ### Tests
 
-- 14,751 lines over the turret roof from above, flat and below: no gaps, no wrong hits, no double layers.
-- 273,000 lines through the whole tank against a separate calculation: no wrong answers.
-- Ten camera views, two with the turret turned: right part and layers in each.
-- All 48 automatic game checks passed.
+- Every sound was recorded alone and in the mix inside the packaged game: right sound, right moment, no clicks, no clipping.
+- All 55 automatic game checks passed, plus an independent review.
 
 ### Known limits
 
-- Roof, lids, rims and cap are set to 10 mm. That is an estimate. The size of two openings, the steel of the rims and how the round rim is fixed are estimates too.
-- Near the bend in the roof, armour and picture differ by up to 3.4 mm.
-- Hinges, handles, periscopes and the signal opening have no armour of their own.
-- Armour queries take longer than in Preview 2. Only the armour view uses them so far.
-- A line along one plate that ends at another can count once or twice. The turret front counts twice beside the shield flange.
-- Shots still do no damage. Penetration, ricochet, fragments and crew are not in this version.
-- Tested automatically, not yet by hand. Stutter is a known open issue.
-
-### Sources
-
-- [Tank T-26, service manual, Voenizdat 1940](https://djvu.online/file/eCSdnwamlltjf), hatches, port rim and ventilation cap
-- A. Solyankin and others, table [quoted by Wikipedia](https://ru.wikipedia.org/wiki/%D0%A2-26), 10 mm roof
-- [War Thunder Wiki, T-26 mod. 1939](https://wiki.warthunder.com/7785-t-26-mod-1939-workhorse-of-the-red-army), 10 mm turret roof
+- Nobody has listened to the sounds in the game yet, only measured them. Balance and character need your ears.
+- Which recording fits which ground was chosen by measurement. Single knocks in the track and brake loops can still repeat audibly.
+- A braked inside track in a turn has no brake sound of its own.
+- Nose roof and engine deck are set to 6 mm by deduction. One table can be read as 10 mm. Sheet thickness of the mudguards is unknown.
+- Shots do no damage. Penetration, ricochet, fragments and crew are not in this version.
+- Not yet played by hand. Stutter is a known open issue.
 
 ### Windows ZIP verification
 
-353,443,525 bytes, 3,548 files
+357,955,036 bytes, 3,616 files
 
-SHA-256    78b171ac8e753d04b914f229507239e8bc5c0581ac2b82cfe6d70a7e3b6d1bb5
+SHA-256    ffbf96ae00f7fbc1f0f0fa69a3c8274d0b492f04b19ebf141f65f30875f89e68
